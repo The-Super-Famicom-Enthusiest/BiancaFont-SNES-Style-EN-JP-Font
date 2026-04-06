@@ -8,4 +8,5 @@ ABCDEFGHIJKLMNOPQRSTUVWXYZあいうえおかきくけこさしすせそたちつ
 abcdefghijklmnopqrstuvwxyzアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲンギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポゕゖゅァィゥェォ
 がガ1234567890!@#$%^&*()_+-=<,>.?/"':;[]{}\|~`†↩♡日人一大二年本中天魚勇者口山男女子父母友先生行来買木山川土火水小白黒国会店見 ！ーょャュョッヮヵヶ？⁉：；。、…
 
-Preview:<img width="796" height="381" alt="image" src="https://github.com/user-attachments/assets/9c5671e1-6ebf-4896-9759-0754409104fe" />
+Preview:
+<img width="796" height="381" alt="image" src="https://github.com/user-attachments/assets/9c5671e1-6ebf-4896-9759-0754409104fe" />
