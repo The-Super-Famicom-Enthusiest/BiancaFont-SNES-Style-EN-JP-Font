@@ -2,8 +2,7 @@
 A Font for use of Godot/Redot Engine or for NES/SNES projects as a font for games, Feel free to use in any commercial or hobby projects, please do not distribute as-is, and i do not mind credit, but it is appreciated.
 This font is licensed under the MIT License, see link for more details https://en.wikipedia.org/wiki/MIT_License
 
-For miscalanious reasons, I decided to add a shadow and shine to the text, this can be set to inactive in the Godot editor though. 
-***I also made the numbers taller so they fit more with the English characters, at first they seemed to only work with the Japanese text, apologies.
+NOTE: the image preview is from an older version, and I am too lazy to take another pic, so if you wish to see what the more recent versions look like, you will have to try them individually.
 
 Char Support: 
 
