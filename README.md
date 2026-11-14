@@ -1,5 +1,5 @@
 # BiancaFont-SNES-Style-EN-JP-Font Now On Version 2.0!!!
-A Font for use of Godot/Redot Engine or for NES/SNES projects as a font for games, Feel free to use in any commercial or hobby projects, please do not distribute as-is, and i do not mind credit, but it is appreciated.
+A Font for use of Redot Engine/Godot or for NES/SNES projects as a font for games, Feel free to use in any commercial or hobby projects, please do not distribute as-is, and i do not mind credit, but it is appreciated.
 This font is licensed under the MIT License, see link for more details https://en.wikipedia.org/wiki/MIT_License
 
 NOTE: the image preview is from an older version, and I am too lazy to take another pic, so if you wish to see what the more recent versions look like, you will have to try them individually.
